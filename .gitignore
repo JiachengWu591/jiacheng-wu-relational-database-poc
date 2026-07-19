@@ -1,10 +1,8 @@
 # User Settings
 learn_this_project.egg-info/
 docs/source/**/index.md
-.claude/skills/lesson-smith*
-.claude/claude-code-message*
-.claude/settings.local.json
-.claude/settings.json
+.claude/
+.vscode/
 tmp/
 
 # Byte-compiled / optimized / DLL files
