@@ -4,6 +4,7 @@ docs/source/**/index.md
 .claude/skills/lesson-smith*
 .claude/claude-code-message*
 .claude/settings.local.json
+.claude/settings.json
 tmp/
 
 # Byte-compiled / optimized / DLL files
