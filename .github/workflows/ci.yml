@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "01-Introduction-to-Relational-Database"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jdx/mise-action@v2
+      - run: mise run inst
+      - run: uv run pytest -q
